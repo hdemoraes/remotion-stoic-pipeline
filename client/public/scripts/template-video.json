@@ -1,0 +1,164 @@
+{
+  "name": "Long-Form Video Title",
+  "description": "A longer video exploring Stoic philosophy",
+  "theme": "stoic",
+  "format": "video",
+  "fps": 30,
+  "durationSeconds": 900,
+  "scenes": [
+    {
+      "id": "intro-title",
+      "type": "title",
+      "duration": 180,
+      "data": {
+        "title": "The Stoic Path",
+        "subtitle": "A Journey Through Ancient Wisdom",
+        "background": "linear-gradient(135deg, #8B7355 0%, #D4AF37 50%, #8B7355 100%)",
+        "textColor": "#F5F1ED"
+      }
+    },
+    {
+      "id": "section-01",
+      "type": "image",
+      "duration": 900,
+      "data": {
+        "url": "https://your-image-url.com/section1.jpg",
+        "zoom": {
+          "start": 1,
+          "end": 1.1,
+          "direction": "in"
+        },
+        "textOverlays": [
+          {
+            "content": "Section 1: Understanding Virtue",
+            "startFrame": 0,
+            "endFrame": 900,
+            "fontSize": 48,
+            "fontFamily": "Playfair Display",
+            "color": "#D4AF37",
+            "alignment": "center",
+            "animation": "fade-in",
+            "animationDuration": 30
+          },
+          {
+            "content": "Virtue is the highest good and the path to a meaningful life.",
+            "startFrame": 150,
+            "endFrame": 900,
+            "fontSize": 32,
+            "fontFamily": "Lora",
+            "color": "#F5F1ED",
+            "alignment": "center",
+            "animation": "slide-up",
+            "animationDuration": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "section-02",
+      "type": "image",
+      "duration": 900,
+      "data": {
+        "url": "https://your-image-url.com/section2.jpg",
+        "zoom": {
+          "start": 1,
+          "end": 1.1,
+          "direction": "in"
+        },
+        "textOverlays": [
+          {
+            "content": "Section 2: Acceptance and Control",
+            "startFrame": 0,
+            "endFrame": 900,
+            "fontSize": 48,
+            "fontFamily": "Playfair Display",
+            "color": "#D4AF37",
+            "alignment": "center",
+            "animation": "fade-in",
+            "animationDuration": 30
+          },
+          {
+            "content": "Focus on what you can control, accept what you cannot.",
+            "startFrame": 150,
+            "endFrame": 900,
+            "fontSize": 32,
+            "fontFamily": "Lora",
+            "color": "#F5F1ED",
+            "alignment": "center",
+            "animation": "slide-up",
+            "animationDuration": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "section-03",
+      "type": "image",
+      "duration": 900,
+      "data": {
+        "url": "https://your-image-url.com/section3.jpg",
+        "zoom": {
+          "start": 1,
+          "end": 1.1,
+          "direction": "in"
+        },
+        "textOverlays": [
+          {
+            "content": "Section 3: Living with Purpose",
+            "startFrame": 0,
+            "endFrame": 900,
+            "fontSize": 48,
+            "fontFamily": "Playfair Display",
+            "color": "#D4AF37",
+            "alignment": "center",
+            "animation": "fade-in",
+            "animationDuration": 30
+          },
+          {
+            "content": "Find your purpose and live in alignment with your values.",
+            "startFrame": 150,
+            "endFrame": 900,
+            "fontSize": 32,
+            "fontFamily": "Lora",
+            "color": "#F5F1ED",
+            "alignment": "center",
+            "animation": "slide-up",
+            "animationDuration": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "outro-title",
+      "type": "title",
+      "duration": 180,
+      "data": {
+        "title": "Live Stoically",
+        "subtitle": "Subscribe for more wisdom",
+        "background": "linear-gradient(135deg, #2C2416 0%, #8B7355 100%)",
+        "textColor": "#F5F1ED"
+      }
+    }
+  ],
+  "audioTracks": [
+    {
+      "url": "https://your-audio-url.com/voiceover-long.mp3",
+      "volume": 1,
+      "startTime": 0,
+      "fadeIn": 500,
+      "fadeOut": 500
+    },
+    {
+      "url": "https://your-audio-url.com/background-music-long.mp3",
+      "volume": 0.25,
+      "startTime": 0,
+      "fadeIn": 1000,
+      "fadeOut": 1000
+    }
+  ],
+  "metadata": {
+    "author": "Your Name",
+    "createdAt": "2026-04-29",
+    "tags": ["stoicism", "philosophy", "long-form"]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "my first video",
+  "description": "Auto-generated video from 5 images",
+  "theme": "stoic",
+  "format": "shorts",
+  "fps": 30,
+  "durationSeconds": 35,
+  "scenes": [
+    {
+      "id": "scene-1",
+      "type": "image",
+      "duration": 210,
+      "data": {
+        "url": "/images/scene_01.png",
+        "textOverlays": []
+      }
+    },
+    {
+      "id": "scene-2",
+      "type": "image",
+      "duration": 210,
+      "data": {
+        "url": "/images/scene_02.png",
+        "textOverlays": []
+      }
+    },
+    {
+      "id": "scene-3",
+      "type": "image",
+      "duration": 210,
+      "data": {
+        "url": "/images/scene_03.png",
+        "textOverlays": []
+      }
+    },
+    {
+      "id": "scene-4",
+      "type": "image",
+      "duration": 210,
+      "data": {
+        "url": "/images/scene_04.png",
+        "textOverlays": []
+      }
+    },
+    {
+      "id": "scene-5",
+      "type": "image",
+      "duration": 210,
+      "data": {
+        "url": "/images/scene_05.png",
+        "textOverlays": []
+      }
+    }
+  ],
+  "audioTracks": []
+}

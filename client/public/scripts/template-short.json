@@ -1,0 +1,105 @@
+{
+  "name": "Your Video Title",
+  "description": "Brief description of your video",
+  "theme": "stoic",
+  "format": "shorts",
+  "fps": 30,
+  "durationSeconds": 60,
+  "scenes": [
+    {
+      "id": "intro-title",
+      "type": "title",
+      "duration": 90,
+      "data": {
+        "title": "Your Main Title",
+        "subtitle": "Your Subtitle",
+        "background": "linear-gradient(135deg, #8B7355 0%, #D4AF37 50%, #8B7355 100%)",
+        "textColor": "#F5F1ED"
+      }
+    },
+    {
+      "id": "scene-01",
+      "type": "image",
+      "duration": 450,
+      "data": {
+        "url": "https://your-image-url.com/image1.jpg",
+        "zoom": {
+          "start": 1,
+          "end": 1.15,
+          "direction": "in"
+        },
+        "textOverlays": [
+          {
+            "content": "Your text overlay here",
+            "startFrame": 0,
+            "endFrame": 450,
+            "fontSize": 36,
+            "fontFamily": "Lora",
+            "color": "#F5F1ED",
+            "alignment": "center",
+            "animation": "fade-in",
+            "animationDuration": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "type": "image",
+      "duration": 450,
+      "data": {
+        "url": "https://your-image-url.com/image2.jpg",
+        "zoom": {
+          "start": 1,
+          "end": 1.15,
+          "direction": "in"
+        },
+        "textOverlays": [
+          {
+            "content": "Another text overlay",
+            "startFrame": 0,
+            "endFrame": 450,
+            "fontSize": 36,
+            "fontFamily": "Lora",
+            "color": "#F5F1ED",
+            "alignment": "center",
+            "animation": "slide-up",
+            "animationDuration": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "outro-title",
+      "type": "title",
+      "duration": 90,
+      "data": {
+        "title": "Thank You",
+        "subtitle": "Subscribe for more",
+        "background": "linear-gradient(135deg, #2C2416 0%, #8B7355 100%)",
+        "textColor": "#F5F1ED"
+      }
+    }
+  ],
+  "audioTracks": [
+    {
+      "url": "https://your-audio-url.com/voiceover.mp3",
+      "volume": 1,
+      "startTime": 0,
+      "fadeIn": 500,
+      "fadeOut": 500
+    },
+    {
+      "url": "https://your-audio-url.com/background-music.mp3",
+      "volume": 0.3,
+      "startTime": 0,
+      "fadeIn": 1000,
+      "fadeOut": 1000
+    }
+  ],
+  "metadata": {
+    "author": "Your Name",
+    "createdAt": "2026-04-29",
+    "tags": ["stoicism", "philosophy"]
+  }
+}
